@@ -23,6 +23,7 @@
     const message = document.getElementById('message').value.trim();
     const subject = encodeURIComponent('Portfolio enquiry from ' + name);
     const bodyText = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+    // Later: replace this mailto flow with a Formspree endpoint (or fetch POST) when the form backend is configured.
     const mailto = 'mailto:temitayooladele065@gmail.com?subject=' + subject + '&body=' + bodyText;
     document.getElementById('formNote').textContent = 'Your email app should open with the message prepared. Review it and press Send to deliver it.';
     window.location.href = mailto;
