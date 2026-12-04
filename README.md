@@ -20,5 +20,7 @@ Open `index.html` in a browser, or serve the folder with any static web server.
 - `images/` — portfolio imagery
 - `assets/` — downloadable CV
 
-## Before publishing
-Confirm education details and replace the CV draft with the verified education record. Configure a server-side form provider if direct message delivery is required.
+## Publishing notes
+- Education dates are confirmed in the portfolio: OYSCATECH (2024–2026) and SQI College of ICT (2026–Present).
+- The contact form currently opens the visitor's email application; configure Formspree or another server-side provider if direct website submissions are needed.
+- Review the downloadable CV content before using it for formal applications.
