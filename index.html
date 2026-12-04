@@ -1,79 +1,247 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="purple">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Richard Temitayo — Full Stack Developer building practical web experiences and learning in public.">
-  <meta name="theme-color" content="#0b0916">
+  <meta name="description" content="Richard Temitayo — Full Stack Developer building useful, thoughtful web experiences with HTML, CSS and JavaScript.">
+  <meta name="theme-color" content="#6d3bd1">
   <title>Richard Temitayo | Full Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script defer src="js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-theme="purple">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top navigation -->
   <header class="site-header">
-    <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
-      <a class="brand" href="#home"><span class="brand-mark">RT</span><span>Richard Temitayo<small>Full Stack Developer</small></span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <nav class="navbar navbar-expand-lg section-shell" aria-label="Main navigation">
+      <a class="navbar-brand brand" href="#home" aria-label="Richard Temitayo home">
+        <span class="brand-mark">RT</span>
+        <span class="brand-name">Richard Temitayo</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
       <div class="collapse navbar-collapse" id="siteNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-          <li><a class="nav-link" href="#about">About</a></li><li><a class="nav-link" href="#skills">Skills</a></li><li><a class="nav-link" href="#projects">Projects</a></li><li><a class="nav-link" href="#experience">Experience</a></li><li><a class="nav-link" href="#education">Education</a></li><li><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="theme-wrap"><label class="visually-hidden" for="themeSelect">Choose theme</label><select id="themeSelect" class="theme-select" aria-label="Choose color theme"><option value="purple">Dark Purple</option><option value="light">Light Clean White</option><option value="green">Black + Green</option><option value="blue">Blue + White</option></select></li>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
+        <div class="theme-control">
+          <label class="visually-hidden" for="themeSelect">Choose theme</label>
+          <select class="theme-select" id="themeSelect">
+            <option value="purple">Purple</option>
+            <option value="light">Light</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+          </select>
+        </div>
       </div>
     </nav>
   </header>
-  <main id="main">
-    <section class="hero section-shell" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> BUILDING, LEARNING, IMPROVING</p>
-        <h1>Turning ideas into <span>useful web experiences.</span></h1>
-        <h2>I'm Richard Temitayo — <strong>Full Stack Developer</strong></h2>
-        <p class="hero-intro">I learn by building. I enjoy taking an idea from a rough interface to something people can actually use, then refining it through testing, feedback and iteration.</p>
-        <div class="hero-actions"><a class="btn btn-primary-custom" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="btn btn-outline-custom" href="assets/richard-temitayo-cv.pdf" download>Download CV ↓</a></div>
-        <div class="social-links"><a href="https://github.com/richarddeveops" target="_blank" rel="noopener">GitHub ↗</a><a href="mailto:temitayooladele065@gmail.com">Email ↗</a><a href="https://wa.me/2349045589249" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+
+  <main id="main-content">
+    <!-- 1. Hero -->
+    <section class="hero-section" id="home">
+      <div class="hero-inner section-shell">
+        <div class="hero-copy">
+          <p class="hero-kicker"><span class="availability-dot"></span> BUILDING THE WEB, ONE PROJECT AT A TIME</p>
+          <h1>RICHARD<br><span>TEMITAYO</span></h1>
+          <p class="hero-role">Full Stack Developer</p>
+          <p class="hero-intro">I build clean, responsive and useful web experiences. I enjoy turning ideas into practical interfaces, learning how things work, and improving every project through iteration.</p>
+          <div class="hero-actions">
+            <a class="button button-white" href="#projects">View My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="assets/richard-temitayo-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/richarddeveops" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="mailto:temitayooladele065@gmail.com">Email <span aria-hidden="true">↗</span></a>
+            <a href="tel:+2349045589249">WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Portrait placeholder">
+          <div class="avatar-orbit orbit-one"></div>
+          <div class="avatar-orbit orbit-two"></div>
+          <div class="avatar-frame" id="avatarFrame">
+            <img class="avatar-image" id="avatarImage" src="images/avatar.png" alt="">
+          </div>
+          <span class="hero-visual-caption">IMAGINATION → INTERFACE</span>
+        </div>
       </div>
-      <div class="hero-art"><div class="art-glow"></div><img src="images/avatar.png" alt="3D illustration of a young developer wearing headphones at a laptop in a creative studio"><span class="art-caption">CODE · MUSIC · FILM</span></div>
-      <div class="hero-index">01 / PORTFOLIO</div>
+      <div class="hero-bottom-line section-shell"><span>HTML · CSS · JAVASCRIPT</span><span>PORTFOLIO / 2026</span></div>
     </section>
+
+    <!-- 2. About Me -->
     <section class="content-section section-shell" id="about">
-      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Not just writing code.<br><span>Learning how to build well.</span></h2></div>
-      <div class="about-grid"><p class="about-lead">I'm a developer growing through hands-on projects, experiments and the occasional stubborn bug.</p><div class="about-body"><p>My GitHub shows a practical learning path: starting with HTML and CSS interfaces, moving into JavaScript interactions, and building browser-based tools such as a study hub with task tracking and a Pomodoro timer. I also experiment with recreating familiar interfaces to improve my eye for layout and detail.</p><p>I care about making things understandable, responsive and useful. I'm still developing my craft, so I treat every project as a chance to improve how I plan, structure, test and explain my work.</p></div></div>
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg>
+        </span>
+        <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>About Me</h2></div>
+      </div>
+      <div class="about-card surface-card">
+        <div class="about-lead">I’m a developer who believes useful software starts with understanding the people who use it.</div>
+        <div class="about-copy">
+          <p>I’m Richard Temitayo, a Full Stack Developer in training with a Computer Science background. I enjoy building web interfaces, experimenting with JavaScript, and learning how front-end experiences connect to the systems behind them.</p>
+          <p>My approach is practical: build something, test it, learn from what breaks, and make it better. I’m currently strengthening my software engineering skills while working on personal projects.</p>
+          <div class="about-facts">
+            <span><strong>01</strong> Curious by nature</span>
+            <span><strong>02</strong> Learn by building</span>
+            <span><strong>03</strong> Improve through iteration</span>
+          </div>
+        </div>
+      </div>
     </section>
+
+    <!-- 3. My Skills -->
     <section class="content-section section-shell" id="skills">
-      <div class="section-heading"><p class="eyebrow">TOOLS I WORK WITH</p><h2>Skills in progress.</h2><p class="section-subtitle">A practical snapshot of tools and concepts represented in my public projects.</p></div>
-      <div class="skill-grid">
-        <article class="skill-card"><span>01</span><h3>HTML5</h3><p>Semantic page structure</p></article><article class="skill-card"><span>02</span><h3>CSS3</h3><p>Responsive layouts and styling</p></article><article class="skill-card"><span>03</span><h3>JavaScript</h3><p>DOM, events and browser logic</p></article><article class="skill-card"><span>04</span><h3>Bootstrap</h3><p>Utility classes and components</p></article><article class="skill-card"><span>05</span><h3>Git & GitHub</h3><p>Version control and repositories</p></article><article class="skill-card"><span>06</span><h3>Web Storage</h3><p>Saving client-side application state</p></article><article class="skill-card"><span>07</span><h3>UI Recreation</h3><p>Translating references into interfaces</p></article><article class="skill-card"><span>08</span><h3>Debugging</h3><p>Iterating through issues and fixes</p></article>
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></svg>
+        </span>
+        <div><p class="eyebrow">TOOLS I WORK WITH</p><h2>My Skills</h2></div>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card surface-card"><span class="skill-icon">HTML</span><h3>HTML</h3><p>Semantic structure and accessible page content.</p></article>
+        <article class="skill-card surface-card"><span class="skill-icon">CSS</span><h3>CSS</h3><p>Responsive layouts, styling and visual polish.</p></article>
+        <article class="skill-card surface-card"><span class="skill-icon">JS</span><h3>Vanilla JavaScript</h3><p>DOM interaction, events and browser behaviour.</p></article>
+        <article class="skill-card surface-card"><span class="skill-icon">B</span><h3>Little Bootstrap</h3><p>Using components and grid utilities where useful.</p></article>
+        <article class="skill-card surface-card"><span class="skill-icon">GIT</span><h3>Git</h3><p>Tracking changes and working with branches.</p></article>
+        <article class="skill-card surface-card"><span class="skill-icon">GH</span><h3>GitHub</h3><p>Managing repositories and sharing project work.</p></article>
       </div>
     </section>
+
+    <!-- 4. Featured Projects -->
     <section class="content-section section-shell" id="projects">
-      <div class="section-heading heading-row"><div><p class="eyebrow">SELECTED BUILDS</p><h2>Projects with a purpose.</h2></div><a class="text-link" href="https://github.com/richarddeveops?tab=repositories" target="_blank" rel="noopener">All public repositories ↗</a></div>
-      <div class="project-grid">
-        <article class="project-card"><div class="project-visual visual-focus"><span>FOCUS / FLOW</span><div class="mock-window"><i></i><i></i><i></i><b>Make time for what matters.</b><small>Tasks · Focus timer · Progress</small></div></div><div class="project-info"><p class="project-type">PRODUCTIVITY WEB APP</p><h3>FocusForge Study Hub</h3><p>A browser-based study companion combining task management, a Pomodoro timer and progress tracking. It reflects my interest in building practical tools, not just static pages.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web Storage</span></div><a href="https://github.com/richarddeveops/focusforge-study-hub" target="_blank" rel="noopener">View source on GitHub ↗</a></div></article>
-        <article class="project-card"><div class="project-visual visual-calc"><div class="calculator-art"><span>0</span><div>AC　±　%　÷</div><div>7　8　9　×</div><div>4　5　6　−</div><div>1　2　3　+</div><div>0　　 .　=</div></div></div><div class="project-info"><p class="project-type">JAVASCRIPT EXERCISE</p><h3>JavaScript Keypad Calculator</h3><p>A compact calculator built to practise event handling, input state and arithmetic logic while keeping the interface clear and usable.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Vanilla JavaScript</span></div><a href="https://github.com/richarddeveops/javascript-keypad-calculator" target="_blank" rel="noopener">View source on GitHub ↗</a></div></article>
-        <article class="project-card"><div class="project-visual visual-palm"><div class="palm-card"><span>p</span><b>Palmpay</b><small>Payments made simple</small><div class="palm-lines"></div></div></div><div class="project-info"><p class="project-type">FRONT-END RECREATION</p><h3>PalmPay Website Recreation</h3><p>A front-end recreation exercise focused on translating a familiar product interface into a structured web layout and improving visual accuracy with HTML and CSS.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div><a href="https://github.com/richarddeveops/CSS-clone--palmpay.com-" target="_blank" rel="noopener">View source on GitHub ↗</a></div></article>
+      <div class="section-heading heading-with-note">
+        <div class="heading-title">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5m8-5v5"/></svg>
+          </span>
+          <div><p class="eyebrow">SELECTED BUILDS</p><h2>Featured Projects</h2></div>
+        </div>
+        <p class="section-note">A selection of things I’ve built while learning and practising development.</p>
       </div>
-      <p class="fine-print">Project descriptions reflect the public repository work reviewed for this portfolio. Live demos are not linked where a deployed URL could not be independently verified.</p>
+
+      <div class="projects-grid">
+        <article class="project-card surface-card">
+          <div class="project-art art-focus"><span class="art-label">FOCUSFORGE</span><div class="mini-dashboard"><div class="mini-top"><i></i><i></i><i></i></div><b>Make room<br>for focus.</b><div class="mini-progress"><span></span></div><small>FOCUS SESSION · 25:00</small></div></div>
+          <div class="project-content"><p class="project-category">PRODUCTIVITY WEB APP</p><h3>FocusForge Study Hub</h3><p>A browser-based study companion for planning tasks, running focus sessions and tracking progress across a study week.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Local Storage</span></div><a class="project-link" href="https://github.com/richarddeveops/focusforge-study-hub" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div>
+        </article>
+
+        <article class="project-card surface-card">
+          <div class="project-art art-calculator"><div class="calculator-mock"><span class="calc-result">8,024</span><div class="calc-keys"><i>AC</i><i>±</i><i>%</i><i>÷</i><i>7</i><i>8</i><i>9</i><i>×</i><i>4</i><i>5</i><i>6</i><i>−</i><i>1</i><i>2</i><i>3</i><i>+</i><i>0</i><i>.</i><i>=</i></div></div></div>
+          <div class="project-content"><p class="project-category">JAVASCRIPT APPLICATION</p><h3>JavaScript Keypad Calculator</h3><p>A compact calculator built to practise event handling, input state and arithmetic logic in an interactive interface.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Vanilla JavaScript</span></div><a class="project-link" href="https://github.com/richarddeveops/javascript-keypad-calculator" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div>
+        </article>
+
+        <article class="project-card surface-card">
+          <div class="project-art art-palmpay"><div class="palm-mock"><span class="palm-mark">P</span><b>Palmpay</b><small>Payments made simple</small><div class="palm-mock-lines"></div></div></div>
+          <div class="project-content"><p class="project-category">FRONT-END RECREATION</p><h3>PalmPay Website Recreation</h3><p>A front-end recreation exercise focused on translating a familiar product interface into a structured web layout.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div><a class="project-link" href="https://github.com/richarddeveops/CSS-clone--palmpay.com-" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div>
+        </article>
+
+        <article class="project-card surface-card">
+          <div class="project-art art-elearning"><div class="learning-mock"><span>LEARN / GROW</span><b>Learn something<br>new today.</b><div class="learning-row"><i></i><i></i><i></i></div></div></div>
+          <div class="project-content"><p class="project-category">MULTI-PAGE WEBSITE</p><h3>eLearning Website</h3><p>An educational website with course-focused pages and navigation, built as a practical exercise in structuring a larger website.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Web Layout</span></div><a class="project-link" href="https://github.com/richarddeveops/eLearning-website" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div>
+        </article>
+
+        <article class="project-card surface-card">
+          <div class="project-art art-alumni"><div class="alumni-mock"><span>ALUMNI HUB</span><b>Stay connected.<br>Keep growing.</b><div class="alumni-avatars"><i>R</i><i>T</i><i>A</i></div></div></div>
+          <div class="project-content"><p class="project-category">INFORMATION WEBSITE CONCEPT</p><h3>Alumni Information System</h3><p>A web interface concept for an alumni community, with a focus on navigation and presenting directory, events and community information.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Interface Design</span></div><a class="project-link" href="https://github.com/richarddeveops/alumniinformationsystem" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div>
+        </article>
+
+        <article class="project-card surface-card">
+          <div class="project-art art-birthday"><div class="birthday-mock"><span>MADE FOR YOU</span><b>A little moment<br>to remember.</b><div class="birthday-stars">✦　✧　✦</div></div></div>
+          <div class="project-content"><p class="project-category">INTERACTIVE PERSONAL PAGE</p><h3>Birthday Surprise Page</h3><p>A personalised interactive page using animated scenes and reveal-style content to create a small browser experience.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Animation</span></div><a class="project-link" href="https://github.com/richarddeveops/happybirthday-daredevil" target="_blank" rel="noopener noreferrer">View on GitHub <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="fine-print">Live demo links are shown only when a deployed URL can be verified. The projects above currently link to their source repositories.</p>
     </section>
+
+    <!-- 5. Experience -->
     <section class="content-section section-shell" id="experience">
-      <div class="section-heading"><p class="eyebrow">HOW I'VE BEEN GROWING</p><h2>Experience through building.</h2></div>
-      <div class="timeline"><article><span class="timeline-mark">01</span><div><p class="project-type">INDEPENDENT PROJECT WORK</p><h3>Front-end development practice</h3><p>Built and refined responsive page layouts, recreated reference interfaces, and practised turning visual ideas into structured HTML and CSS.</p></div></article><article><span class="timeline-mark">02</span><div><p class="project-type">JAVASCRIPT APPLICATIONS</p><h3>Interactive browser experiences</h3><p>Worked with DOM events, application state, timers, task flows and browser storage while developing small tools and a study-focused web application.</p></div></article><article><span class="timeline-mark">03</span><div><p class="project-type">CONTINUOUS LEARNING</p><h3>Version control and iteration</h3><p>Used Git and GitHub to organise projects, track changes, maintain repositories and learn from the process of shipping and improving code.</p></div></article></div>
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-11 0v2h4v-2"/></svg>
+        </span>
+        <div><p class="eyebrow">HOW I’VE BEEN GROWING</p><h2>Experience</h2></div>
+      </div>
+      <div class="experience-card surface-card">
+        <article class="experience-item"><span class="experience-number">01</span><div><p class="project-category">INDEPENDENT PROJECT WORK</p><h3>Front-end development practice</h3><p>Built and refined responsive page layouts, recreated reference interfaces, and practised turning visual ideas into structured HTML and CSS.</p></div></article>
+        <article class="experience-item"><span class="experience-number">02</span><div><p class="project-category">JAVASCRIPT APPLICATIONS</p><h3>Interactive browser experiences</h3><p>Worked with DOM events, application state, timers, task flows and browser storage while developing small tools and a study-focused web application.</p></div></article>
+        <article class="experience-item"><span class="experience-number">03</span><div><p class="project-category">CONTINUOUS LEARNING</p><h3>Version control and iteration</h3><p>Used Git and GitHub to organise projects, track changes, maintain repositories and learn from the process of shipping and improving code.</p></div></article>
+      </div>
       <p class="fine-print">These are project-based learning experiences, not claims of formal employment.</p>
     </section>
+
+    <!-- 6. Education -->
     <section class="content-section section-shell" id="education">
-      <div class="section-heading"><p class="eyebrow">EDUCATION</p><h2>Learning is ongoing.</h2></div>
-      <div class="education-panel"><div class="education-icon">ED</div><div><h3>Oyo State College of Agriculture and Technology (OYSCATECH)</h3><p>National Diploma (ND), Computer Science <span class="education-date">2024–2026</span></p><h3>SQI College of ICT</h3><p>Software Engineering <span class="education-date">2026–Present</span></p></div></div>
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"/></svg>
+        </span>
+        <div><p class="eyebrow">EDUCATION</p><h2>Learning is ongoing.</h2></div>
+      </div>
+      <div class="education-grid">
+        <article class="education-card surface-card"><span class="education-year">2024 — 2026</span><h3>Oyo State College of Agriculture and Technology (OYSCATECH)</h3><p>National Diploma (ND), Computer Science</p><span class="education-tag">COMPLETED</span></article>
+        <article class="education-card surface-card"><span class="education-year">2026 — PRESENT</span><h3>SQI College of ICT</h3><p>Software Engineering</p><span class="education-tag">IN PROGRESS</span></article>
+      </div>
     </section>
-    <section class="contact-section section-shell" id="contact">
-      <div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something<br><span>useful together.</span></h2><p>Have an idea, feedback or an opportunity? Send a message.</p><div class="contact-details"><a href="mailto:temitayooladele065@gmail.com">temitayooladele065@gmail.com</a><a href="tel:+2349045589249">+234 904 558 9249</a><a href="https://github.com/richarddeveops" target="_blank" rel="noopener">github.com/richarddeveops</a></div></div>
-      <form id="contactForm" class="contact-form"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120"><label for="message">What would you like to discuss?</label><textarea id="message" name="message" rows="5" required maxlength="2000"></textarea><button class="btn btn-primary-custom" type="submit">Prepare email ↗</button><p class="form-note" id="formNote" role="status">This form opens your email app with the message ready to send. It does not send or store messages on this website.</p></form>
+
+    <!-- 7. Download CV / Resume -->
+    <section class="content-section section-shell" id="resume">
+      <div class="resume-card">
+        <div class="resume-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></svg>
+        </div>
+        <div class="resume-copy"><p class="eyebrow">MY RESUME</p><h2>Want the details?</h2><p>Download my CV to see my education, skills and project experience in one document.</p></div>
+        <a class="button button-primary" href="assets/richard-temitayo-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- 8. Contact Me -->
+    <section class="content-section section-shell contact-section" id="contact">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        </span>
+        <div><p class="eyebrow">LET’S CONNECT</p><h2>Contact Me</h2></div>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-copy"><h3>Have an idea or an opportunity?</h3><p>Send a message, share feedback, or reach out about a project. I’m open to useful conversations and opportunities to build.</p>
+          <div class="contact-details">
+            <a href="mailto:temitayooladele065@gmail.com"><span>Email</span>temitayooladele065@gmail.com</a>
+            <a href="tel:+2349045589249"><span>Phone / WhatsApp</span>09045589249</a>
+            <a href="https://github.com/richarddeveops" target="_blank" rel="noopener noreferrer"><span>GitHub</span>github.com/richarddeveops</a>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form surface-card">
+          <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80">
+          <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+          <label for="message">Your message</label><textarea id="message" name="message" rows="5" required maxlength="2000"></textarea>
+          <button class="button button-primary" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+          <p class="form-note" id="formNote" role="status">This form opens your email app with the message ready to send. It does not send or store messages on this website.</p>
+        </form>
+      </div>
     </section>
   </main>
-  <footer class="site-footer section-shell"><a class="brand" href="#home"><span class="brand-mark">RT</span><span>Richard Temitayo<small>Full Stack Developer</small></span></a><p>Built with HTML, CSS and Vanilla JavaScript.</p><span>© <span id="year"></span> Richard Temitayo</span></footer>
+
+  <footer class="site-footer section-shell">
+    <a class="brand" href="#home"><span class="brand-mark">RT</span><span class="brand-name">Richard Temitayo</span></a>
+    <p>Built with HTML, CSS and Vanilla JavaScript.</p>
+    <span>© <span id="year"></span> Richard Temitayo</span>
+  </footer>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
