@@ -413,6 +413,8 @@ button, input, textarea, select { font: inherit; }
 
 
 /* 14. Portfolio upgrade: services, project filtering and case-study details */
+.hero-section h1 { margin: 23px 0 12px; color: #fff; font: 800 clamp(54px, 7.5vw, 92px)/.98 "Manrope", sans-serif; letter-spacing: -.075em; }
+.hero-section h1 span { color: #e1d3ff; }
 .brand-name { display: grid; line-height: 1.15; }
 .brand-name small { margin-top: 4px; color: var(--muted); font: 800 8px "Manrope", sans-serif; letter-spacing: .18em; }
 .hero-role { letter-spacing: -.02em; }
