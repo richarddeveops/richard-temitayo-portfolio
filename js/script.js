@@ -1,39 +1,93 @@
+/* =========================================================
+   RICHARD TEMITAYO — PORTFOLIO INTERACTIONS
+   Theme selection, image placeholder, contact and navigation
+   ========================================================= */
+
 (() => {
+  "use strict";
+
   const body = document.body;
-  const themeSelect = document.getElementById('themeSelect');
-  const savedTheme = localStorage.getItem('rt-portfolio-theme');
-  const validThemes = ['purple', 'light', 'green', 'blue'];
+  const themeSelect = document.getElementById("themeSelect");
+  const validThemes = ["purple", "light", "green", "blue"];
+  const themeStorageKey = "rt-portfolio-theme";
+
+  // Keep the visitor's selected theme between page visits.
   const applyTheme = (theme) => {
-    const selected = validThemes.includes(theme) ? theme : 'purple';
-    body.dataset.theme = selected;
-    themeSelect.value = selected;
-    localStorage.setItem('rt-portfolio-theme', selected);
+    const selectedTheme = validThemes.includes(theme) ? theme : "purple";
+    body.dataset.theme = selectedTheme;
+    if (themeSelect) themeSelect.value = selectedTheme;
+
+    try {
+      localStorage.setItem(themeStorageKey, selectedTheme);
+    } catch (error) {
+      // The site still works when browser storage is unavailable.
+    }
   };
-  applyTheme(savedTheme || 'purple');
-  themeSelect.addEventListener('change', (event) => applyTheme(event.target.value));
 
-  document.getElementById('year').textContent = new Date().getFullYear();
+  let savedTheme = "purple";
+  try {
+    savedTheme = localStorage.getItem(themeStorageKey) || "purple";
+  } catch (error) {
+    // Use the purple default when browser storage is unavailable.
+  }
+  applyTheme(savedTheme);
 
-  const form = document.getElementById('contactForm');
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const message = document.getElementById('message').value.trim();
-    const subject = encodeURIComponent('Portfolio enquiry from ' + name);
-    const bodyText = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
-    // Later: replace this mailto flow with a Formspree endpoint (or fetch POST) when the form backend is configured.
-    const mailto = 'mailto:temitayooladele065@gmail.com?subject=' + subject + '&body=' + bodyText;
-    document.getElementById('formNote').textContent = 'Your email app should open with the message prepared. Review it and press Send to deliver it.';
-    window.location.href = mailto;
-  });
+  if (themeSelect) {
+    themeSelect.addEventListener("change", (event) => applyTheme(event.target.value));
+  }
 
-  // Close the mobile navigation after selecting a section.
-  document.querySelectorAll('#siteNav .nav-link').forEach((link) => {
-    link.addEventListener('click', () => {
-      const nav = document.getElementById('siteNav');
-      if (nav.classList.contains('show') && window.bootstrap) {
+  // Show the portrait only after images/avatar.png has loaded successfully.
+  // Uploading a replacement image at that exact path makes it appear automatically.
+  const avatarImage = document.getElementById("avatarImage");
+  const avatarFrame = document.getElementById("avatarFrame");
+
+  if (avatarImage && avatarFrame) {
+    const showAvatar = () => avatarFrame.classList.add("has-image");
+    const keepAvatarBlank = () => avatarFrame.classList.remove("has-image");
+
+    avatarImage.addEventListener("load", showAvatar);
+    avatarImage.addEventListener("error", keepAvatarBlank);
+
+    if (avatarImage.complete && avatarImage.naturalWidth > 0) {
+      showAvatar();
+    } else if (avatarImage.complete) {
+      keepAvatarBlank();
+    }
+  }
+
+  // Update the copyright year automatically.
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+
+  // Prepare a message in the visitor's email application.
+  const form = document.getElementById("contactForm");
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const subject = encodeURIComponent("Portfolio enquiry from " + name);
+      const bodyText = encodeURIComponent(
+        "Name: " + name + "\nEmail: " + email + "\n\n" + message
+      );
+      const mailto = "mailto:temitayooladele065@gmail.com?subject=" + subject + "&body=" + bodyText;
+
+      const formNote = document.getElementById("formNote");
+      if (formNote) {
+        formNote.textContent = "Your email app should open with the message prepared. Review it and press Send to deliver it.";
+      }
+      window.location.href = mailto;
+    });
+  }
+
+  // Close the mobile menu after a visitor selects a section.
+  document.querySelectorAll("#siteNav .nav-link").forEach((link) => {
+    link.addEventListener("click", () => {
+      const nav = document.getElementById("siteNav");
+      if (nav && nav.classList.contains("show") && window.bootstrap) {
         window.bootstrap.Collapse.getOrCreateInstance(nav).hide();
       }
     });
